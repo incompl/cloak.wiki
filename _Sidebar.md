@@ -1,7 +1,7 @@
 * [Getting Started](GettingStarted)
-* **Server**
+* _Server_
   * [Configuration](ServerConfiguration)
   * [API](ServerAPI)
-* **Client**
+* _Client_
   * [Configuration](ClientConfiguration)
   * [API](ClientAPI)
