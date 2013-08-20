@@ -1,4 +1,8 @@
-## cloak.configure(config)
+## cloak
+
+Global `cloak` object.
+
+### cloak.configure(config)
 
 Configuration options are given in [[ServerConfiguration]].
 
@@ -12,3 +16,11 @@ Example:
         }
       }
     });
+
+### cloak.run()
+
+Runs the server. Call `cloak.configure` first!
+
+Example:
+
+    cloak.run();
