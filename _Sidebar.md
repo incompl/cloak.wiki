@@ -1,9 +1,6 @@
-# Server
-
-* [Configuration](ServerConfiguration)
-* [API](ServerAPI)
-
-# Client
-
-* [Configuration](ClientConfiguration)
-* [API](ClientAPI)
+* Server
+  * [Configuration](ServerConfiguration)
+  * [API](ServerAPI)
+* Client
+  * [Configuration](ClientConfiguration)
+  * [API](ClientAPI)
