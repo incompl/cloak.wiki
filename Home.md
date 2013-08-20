@@ -1,1 +1,1 @@
-Welcome to the cloak wiki!
+Welcome to the Cloak documentation.
