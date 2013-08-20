@@ -1,3 +1,4 @@
+* [Getting Started](GettingStarted)
 * Server
   * [Configuration](ServerConfiguration)
   * [API](ServerAPI)
