@@ -1,3 +1,5 @@
+These are passed to `cloak.configure()` before calling `cloak.run()` See [[ServerAPI]] for more details on running the server.
+
 * `port` to run on
 * `defaultRoomSize` 1+ (set to "1" if you don't really want "rooms")
 * `autoJoinRoom` true/false
