@@ -8,5 +8,5 @@
 * `room`
   * `init` callback on new room
   * `pulse` called periodically for rooms
-  * `newMember` function(user) {//this is the room} called when a new member joins the room
+  * `newMember` called when a new member joins the room. `this` is the room, function arg is the user
   * `close` callback on closing of room
