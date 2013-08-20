@@ -1,6 +1,4 @@
-## configure
-
-``cloak.configure(config)``
+## cloak.configure(config)
 
 Configuration options are given in [[ServerConfiguration]].
 
