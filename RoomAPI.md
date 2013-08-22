@@ -2,6 +2,10 @@
 
 Add a user to this room.
 
+### room.removeMember(user)
+
+Remove a user from this room. If the user is not in this room, nothing happens and no error occurs.
+
 ### room.data
 
 An object for you to store custom data for each room. Initially it is `{}` and no data is added automatically by cloak.
