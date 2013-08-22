@@ -6,6 +6,7 @@ These are passed to `cloak.configure()` before calling `cloak.run()` See [[Serve
 * `autoJoinRoom` true/false
 * `autoCreateRooms` true/false create rooms as needed, otherwise server must manually create rooms before anyone can connect
 * `reconnectWait` how long the server waits for a user to reconnect before removing them from any rooms they're in
+* `roomLife` how long in ms a room is open before it automatically closes. set to 0 for infinite. default 0
 * `messages`
   * custom events to handle messages from client
 * `room`
