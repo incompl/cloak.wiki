@@ -2,6 +2,10 @@
 
 Send a message to this user. The message handler on the [[client|ClientAPI]] is called if there is one for this message name.
 
+### user.enterRoom(room)
+
+Enter a [[room|RoomAPI]]
+
 ### user.leaveRoom()
 
 User leaves the room they're currently in, if they are in one. They return to the lobby if there is one.
