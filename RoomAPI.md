@@ -4,7 +4,7 @@ Add a user to this room.
 
 ### room.removeMember(user)
 
-Remove a user from this room. If the user is not in this room, nothing happens and no error occurs.
+Remove a user from this room. They are added to the lobby if the server is configured to `autoJoinLobby` (default true). If the user is not in this room, nothing happens and no error occurs.
 
 ### room.data
 
