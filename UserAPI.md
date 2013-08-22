@@ -8,4 +8,4 @@ Enter a [[room|RoomAPI]]
 
 ### user.leaveRoom()
 
-User leaves the room they're currently in, if they are in one. They return to the lobby if there is one.
+User leaves the room they're currently in, if they are in one. They return to the lobby if the server is configured to `autoJoinLobby` (default is true)
