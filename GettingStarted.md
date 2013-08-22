@@ -21,9 +21,15 @@ If you are familiar with [Socket.io](http://socket.io/) this may look familiar. 
 
 ## Creating the server
 
-First, install the Cloak NPM module [TODO].
+First, create a directory for your server and add `package.json` and `server.js` files. A good starting `package.json` looks like this:
 
-Now, create your `server.js`. Use this as a starting point:
+    {
+      name: 'My Cool Game'
+    }
+
+Before writing your server code, install the Cloak NPM module. **Actually, you can't do this yet!** But once you can, you will type `npm install cloak --save`. The `--save` flag will add it to your `package.json` as a dependency. Running `npm install` will install all dependencies listed in the `package.json`.
+
+Now you can create your `server.js`. Use this as a starting point:
 
     var cloak = require('cloak');
 
