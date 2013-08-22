@@ -39,7 +39,7 @@ Create a room. Size is the maximum number of allowed members.
 
 ### cloak.deleteRoom(name)
 
-Delete a room. All members are kicked out.
+Delete a room. All members are kicked out. If the server is configured to `autoJoinLobby` (as by default) the users are added to the lobby.
 
 ### cloak.stop()
 
