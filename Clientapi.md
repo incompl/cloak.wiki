@@ -1,0 +1,23 @@
+## global `cloak` object
+
+### cloak.configure(config)
+
+### cloak.run(host)
+
+    cloak.run('http://localhost:8090');
+
+### cloak.message(name, arg)
+
+Sends a message to the [[server|ServerAPI]]. The message handler on the server gets called if there is one for this message name.
+
+### cloak.connected()
+
+returns true or false
+
+### cloak.listRooms(callback)
+
+The callback's argument is the array of all rooms.
+
+### cloak.joinRoom(id, callback)
+
+Join room based on the room ID. The callback's argument is an object with a `success` property that is true or false.
