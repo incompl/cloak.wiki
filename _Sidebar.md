@@ -2,6 +2,8 @@
 * _Server_
   * [[Configuration|ServerConfiguration]]
   * [[API|ServerAPI]]
+    * [[User|UserAPI]]
+    * [[User|RoomAPI]]
 * _Client_
   * [[Configuration|ClientConfiguration]]
   * [[API|ClientAPI]]
