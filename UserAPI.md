@@ -1,6 +1,6 @@
 ### user.message(name, arg)
 
-Send a message to this user.
+Send a message to this user. The message handler on the [[client|ClientAPI]] is called if there is one for this message name.
 
 ### user.leaveRoom()
 
