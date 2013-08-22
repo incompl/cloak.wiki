@@ -3,7 +3,7 @@
   * [[Configuration|ServerConfiguration]]
   * [[API|ServerAPI]]
     * [[User|UserAPI]]
-    * [[User|RoomAPI]]
+    * [[Room|RoomAPI]]
 * _Client_
   * [[Configuration|ClientConfiguration]]
   * [[API|ClientAPI]]
