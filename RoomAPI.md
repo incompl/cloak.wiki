@@ -1,5 +1,3 @@
-## Room object
-
 ### room.addMember(user)
 
 Add a user to this room.
