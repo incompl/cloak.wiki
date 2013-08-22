@@ -1,6 +1,7 @@
 These are passed to `cloak.configure()` before calling `cloak.run()` See [[ServerAPI]] for more details on running the server.
 
 * `port` to run on
+* `gameLoopSpeed` how frequently do game loop "pulses" happen in ms. default 100
 * `defaultRoomSize` 1+ (set to "1" if you don't really want "rooms")
 * `autoJoinRoom` true/false
 * `autoCreateRooms` true/false create rooms as needed, otherwise server must manually create rooms before anyone can connect
