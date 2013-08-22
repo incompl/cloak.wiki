@@ -13,6 +13,7 @@ These are passed to `cloak.configure()` before calling `cloak.run()` See [[Serve
   * `init` callback on new room
   * `pulse` called periodically for rooms
   * `newMember` called when a new member joins the room. `this` is the room, function arg is the user
+  * `memberLeaves` called when a member leaves the room. `this` is the room, function arg is the user
   * `close` callback on closing of room
 * `lobby`
   * has the same events as `room` (see above) but they only apply to the lobby
