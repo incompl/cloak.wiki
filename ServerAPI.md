@@ -24,3 +24,23 @@ Runs the server. Call `cloak.configure` first!
 Example:
 
     cloak.run();
+
+### cloak.messageAll(name, arg)
+
+The same as doing `user.message(name, arg)` for every connected user.
+
+### cloak.listRooms()
+
+Return an array of all rooms.
+
+### cloak.createRoom(name, size)
+
+Create a room. Size is the maximum number of allowed members.
+
+### cloak.deleteRoom(name)
+
+Delete a room. All members are kicked out.
+
+### cloak.stop()
+
+Stop the game loop, stop accepting new connections, disconnect all users.
