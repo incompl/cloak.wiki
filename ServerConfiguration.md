@@ -7,7 +7,7 @@ These are passed to `cloak.configure()` before calling `cloak.run()` See [[Serve
 * `minRoomMembers` Minimum number of players required for a room to be created. Use with `autoCreateRooms`
 * `autoCreateRooms` default false. create rooms as soon as there are enough users in the lobby to meet the `minRoomMembers`. When a room is created, players in the lobby are automatically added.
 * `reconnectWait` how long the server waits for a user to reconnect before removing them from any rooms they're in
-* `roomLife` how long in ms a room is open before it automatically closes. set to 0 for infinite. default 0
+* `roomLife` how long in ms a room is open before it automatically closes. set to null for infinite. default null
 * `messages`
   * custom events to handle messages from client
 * `room`
