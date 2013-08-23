@@ -5,7 +5,7 @@ Cloak is a library for writing networked HTML5 games using Node.js. By "networke
 * Automatic user identification and reconnection
 * Lobby system
 * Room system
-* More!
+* Chat
 
 ## How does it work?
 
