@@ -7,5 +7,7 @@
   * `resume` (cloak resume, after connect)
   * `end` (cloak end, after disconnect)
   * `error` (cloak error message)
+  * `joinedRoom` (you join a room)
+  * `leftRoom` (you leave a room)
   * `roomMemberJoined` (someone joined the room/lobby you're in)
   * `roomMemberLeft` (someone left the room/lobby you're in)
