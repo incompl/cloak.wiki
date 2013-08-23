@@ -4,8 +4,8 @@ These are passed to `cloak.configure()` before calling `cloak.run()` See [[Serve
 * `gameLoopSpeed` how frequently do game loop "pulses" happen in ms. default 100
 * `defaultRoomSize` Maximum number of players in a room. 1+ (set to "1" if you don't really want "rooms")
 * `autoJoinLobby` true/false
-* `minRoomMembers` Minimum number of players required for a room to be created. Use with `autoCreateRooms`
 * `autoCreateRooms` default false. create rooms as soon as there are enough users in the lobby to meet the `minRoomMembers`. When a room is created, players in the lobby are automatically added.
+* `minRoomMembers` Minimum number of players required for a room to be created. Use with `autoCreateRooms`. If a room drops below this number of members, all members are kicked and the room is closed.
 * `reconnectWait` how long the server waits for a user to reconnect before removing them from any rooms they're in
 * `roomLife` how long in ms a room is open before it automatically closes. set to null for infinite. default null
 * `messages`
