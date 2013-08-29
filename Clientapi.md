@@ -2,6 +2,23 @@
 
 ### cloak.configure(config)
 
+Configuration options are given in [[ClientConfiguration]].
+
+Example:
+
+    cloak.configure({
+      messages: {
+        bar: function(arg) {
+          console.log('bar from server');
+        }
+      },
+      serverEvents: {
+        begin: function() {
+          console.log('begin');
+        }
+      }
+    });
+
 ### cloak.run(host)
 
     cloak.run('http://localhost:8090');
