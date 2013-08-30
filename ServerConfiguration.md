@@ -6,7 +6,8 @@ These are passed to `cloak.configure()` before calling `cloak.run()` See [[Serve
 * `autoJoinLobby` default true. Players automatically join the lobby after connecting, when leaving a room, etc.
 * `autoCreateRooms` default false. create rooms as soon as there are enough users in the lobby to meet the `minRoomMembers`. When a room is created, players in the lobby are automatically added.
 * `minRoomMembers` Minimum number of players required for a room to be created. Use with `autoCreateRooms`. If a room drops below this number of members, all members are kicked and the room is closed.
-* `reconnectWait` how long the server waits for a user to reconnect before removing them from any rooms they're in
+* `reconnectWait` how long the server waits (in milliseconds) for a user to reconnect before deleting them and removing them from any rooms they're in. default 10000. set to `null` to wait forever
+* `reconnectWaitRoomless` overrid `reconnectWait` for users that are not in a room. default `null` which means same as `reconnectWait`
 * `roomLife` how long in ms a room is open before it automatically closes. set to null for infinite. default null
 * `messages`
   * custom events to handle messages from client
