@@ -25,6 +25,10 @@ Example:
 
     cloak.run();
 
+### cloak.userCount()
+
+Returns the number of users on the server. Includes users that are disconnected but have not been pruned per the `reconnectWait` setting.
+
 ### cloak.messageAll(name, arg)
 
 The same as doing `user.message(name, arg)` for every connected user.
