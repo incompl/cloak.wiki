@@ -1,4 +1,4 @@
-First `npm install` in `test` directory.
+Do `npm install` in `test` and `src/server` directories if you haven't.
 
 Then in root directory:
 
