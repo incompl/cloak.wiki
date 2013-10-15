@@ -17,5 +17,6 @@ These are passed to `cloak.configure()` before calling `cloak.run()` See [[Serve
   * `newMember` called when a new member joins the room. `this` is the room, function arg is the user
   * `memberLeaves` called when a member leaves the room. `this` is the room, function arg is the user
   * `close` callback on closing of room
+  * `isAllowedToJoin` function that takes a user and returns true if the user is allowed to join at this time. default is to always allow users to join rooms
 * `lobby`
   * has the same events as `room` (see above) but they only apply to the lobby
