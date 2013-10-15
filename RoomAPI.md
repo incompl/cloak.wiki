@@ -1,6 +1,6 @@
 ### room.addMember(user)
 
-Add a user to this room. If they are already in a room, they are removed from it.
+Add a user to this room. If they are already in a room, they are removed from it. Returns `true` if successful.
 
 ### room.removeMember(user)
 
