@@ -35,7 +35,7 @@ The same as doing `user.message(name, arg)` for every connected user.
 
 ### cloak.createRoom(name, size)
 
-Create a room. Size is the maximum number of allowed members.
+Create a room. Size is the maximum number of allowed members. If size is omitted, uses the server's `defaultRoomSize` setting.
 
 ### cloak.getRoom(id)
 
