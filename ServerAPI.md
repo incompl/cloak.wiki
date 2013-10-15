@@ -45,6 +45,10 @@ Get a room by its ID.
 
 Delete a room. All members are kicked out. If the server is configured to `autoJoinLobby` (as by default) the users are added to the lobby.
 
+### cloak.deleteUser(user)
+
+Delete a user. They are immediately disconnected.
+
 ### cloak.stop()
 
 Stop the game loop, stop accepting new connections, disconnect all users.
