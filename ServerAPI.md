@@ -33,13 +33,13 @@ Returns the number of users on the server. Includes users that are disconnected 
 
 The same as doing `user.message(name, arg)` for every connected user.
 
-### cloak.listRooms()
-
-Return an array of all rooms.
-
 ### cloak.createRoom(name, size)
 
 Create a room. Size is the maximum number of allowed members.
+
+### cloak.getRoom(id)
+
+Get a room by its ID.
 
 ### cloak.deleteRoom(room)
 
