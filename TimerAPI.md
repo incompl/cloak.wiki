@@ -10,21 +10,20 @@ The 3 parameters when creating a timer are:
 
 ## Example
 
-  // On the server
-  var timer = cloak.createTimer('myTimer');
-  timer.start();
-  // later
-  timer.sync(user);
+    // On the server
+    var timer = cloak.createTimer('myTimer');
+    timer.start();
+    // later
+    timer.sync(user);
 
-  // Client configuration
-  client.configure({
-    ...
-    timerEvents: {
+    // Client configuration
+    client.configure({
+      ...
+      timerEvents: {
       myTimer: function(millis) {
         console.log('myTimer value: ' + millis);
       }
-    }
-  });
+    });
 
 ## Methods
 
