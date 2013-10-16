@@ -6,8 +6,8 @@ Timers attempt to compensate for network latency when synchronizing with the cli
 
 The 3 parameters when creating a timer are:
 
-* `name` the name of the timer. It is used for `timer.sync`.
-* `millis` the starting value of the timer.
+* `name` the name of the timer. It is used for `timer.sync`
+* `millis` the starting value of the timer
 * `descending` if the timer values decrease over time, rather than increase (a countdown vs a stopwatch)
 
 ## Example
