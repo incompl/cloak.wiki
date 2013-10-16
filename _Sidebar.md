@@ -8,4 +8,5 @@
 * _Client_
   * [[Configuration|ClientConfiguration]]
   * [[API|ClientAPI]]
-* [[Running Tests|Tests]]
+* _Development
+  * [[Running Tests|Tests]]
