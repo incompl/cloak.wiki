@@ -13,3 +13,5 @@
   * `roomMemberLeft` (someone left the room you're in)
   * `lobbyMemberLeft` (someone left the lobby you're in)
   * `lobbyMemberJoined` (someone left the lobby you're in)
+* `timerEvents`
+  * See [[TimerAPI]]
