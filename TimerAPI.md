@@ -8,7 +8,7 @@ The 3 parameters when creating a timer are:
 
 * `name` the name of the timer. It is used for `timer.sync`
 * `millis` the starting value of the timer
-* `descending` if the timer values decrease over time, rather than increase (a countdown vs a stopwatch)
+* `descending` if the timer value decreases over time, rather than increasing (a countdown vs a stopwatch)
 
 ## Example
 
