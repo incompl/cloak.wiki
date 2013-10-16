@@ -5,7 +5,7 @@ Cloak is a library for writing networked HTML5 games using Node.js. By "networke
 * Automatic user identification and reconnection
 * Lobby system
 * Room system
-* Chat
+* Timers that compensate for network latency
 
 ## How does it work?
 
@@ -13,7 +13,7 @@ Your game will have a client and a server. The client is a HTML5 and JavaScript 
 
 ![Diagram](http://i.imgur.com/IsC6fXb.png)
 
-If you are familiar with [Socket.io](http://socket.io/) this may look familiar. You can think of Cloak as a game-specific version of Socket.io with extra sugar. It currently uses Socket.io as a dependency, but in the future we plan on allowing Cloak to use other network libraries or stand alone.
+If you are familiar with [Socket.io](http://socket.io/) this may look familiar. You can think of Cloak as a game-specific version of Socket.io with extra sugar. It currently uses Socket.io as a dependency, but in the future we might support other network libraries.
 
 ## Creating the server
 
@@ -27,7 +27,7 @@ First, create a directory for your server and add `package.json` and `server.js`
       name: 'My Cool Game'
     }
 
-Before writing your server code, install the Cloak NPM module. **Actually, you can't do this yet!** But once you can, you will type `npm install cloak --save`. The `--save` flag will add it to your `package.json` as a dependency. Later on you can use `npm install` to install all dependencies listed in the `package.json`.
+Before writing your server code, install the Cloak NPM module. Type `npm install cloak --save`. The `--save` flag will add it to your `package.json` as a dependency. Later on you can use `npm install` to install all dependencies listed in the `package.json`.
 
 Now you can create your `server.js`. Use this as a starting point:
 
@@ -39,4 +39,15 @@ Now you can create your `server.js`. Use this as a starting point:
 
     cloak.run();
 
-[TODO]
+That is all you need to do to write a simple Cloak server. It just doesn't do much yet.
+
+To run the server, type `node server.js` in this directory.
+
+In another directory start making a client. There are plenty of different ways to do this. Bare minimum, create an `index.html` that includes the cloak client JavaScript. In your own JavaScript, you can connect to the Cloak server like this:
+
+    cloak.configure({
+      // You'll add stuff here later.
+    });
+
+    cloak.run('http://localhost:8090');
+
