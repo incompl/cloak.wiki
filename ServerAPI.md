@@ -53,6 +53,10 @@ Delete a room. All members are kicked out. If the server is configured to `autoJ
 
 Delete a user. They are immediately disconnected.
 
+### cloak.createTimer(name, millis, descending)
+
+Creates and returns a [[Timer|TimerAPI]] object. `name` is required. `millis` defaults to `0`, `descending` defaults to `false`.
+
 ### cloak.stop()
 
 Stop the game loop, stop accepting new connections, disconnect all users.
