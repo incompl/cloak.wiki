@@ -1,5 +1,11 @@
 Timers are created on the server with `cloak.createTimer`. See [[ServerAPI]].
 
+The 3 parameters when creating a timer are:
+
+* `name` the name of the timer. It is used for `timer.sync`.
+* `millis` the starting value of the timer.
+* `descending` if the timer values decrease over time, rather than increase (a countdown vs a stopwatch)
+
 ### timer.sync(user)
 
 If the user's client has a timer event handler with the same name as this timer, that event handler is called. Timer event handlers are declared in the `timerEvents` section of the [[ClientConfiguration]]. The argument to the event handler is the current milliseconds value of the timer. The `timer.sync` method attempts to compensate for network latency.
