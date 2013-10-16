@@ -78,7 +78,7 @@ In the server config you can create a `messages` section, like this:
 
 This event handler is called when `cloak.message('myMessage')` is called on the client.
 
-Similarly, you can add a `message`s section to the client configuration:
+Similarly, you can add a `messages` section to the client configuration:
 
     // On the client
     cloak.configure({
