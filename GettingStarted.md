@@ -15,6 +15,10 @@ Your game will have a client and a server. The client is a HTML5 and JavaScript 
 
 If you are familiar with [Socket.io](http://socket.io/) this may look familiar. You can think of Cloak as a game-specific version of Socket.io with extra sugar. It currently uses Socket.io as a dependency, but in the future we might support other network libraries.
 
+## Example game
+
+If you would rather learn by taking an existing game and looking under the hood, check out [the example game](https://github.com/bocoup/cloak/tree/master/example)
+
 ## Creating the server
 
 To start making a game using Cloak, make sure you have the following software already installed:
@@ -45,7 +49,7 @@ To run the server, type `node server.js` in this directory.
 
 ## Creating the client
 
-In another directory start making a client. There are plenty of different ways to do this. Bare minimum, create an `index.html` that includes the cloak client JavaScript. In your own JavaScript, you can connect to the Cloak server like this:
+In another directory start making a client. There are plenty of different ways to do this. Bare minimum, create an `index.html` that includes the cloak client JavaScript. See the [example](https://github.com/bocoup/cloak/tree/master/example) if you need help with this. In your own JavaScript, you can connect to the Cloak server like this:
 
     cloak.configure({
       // You'll add stuff here later.
