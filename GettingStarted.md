@@ -65,6 +65,7 @@ The main thing you'll want to do is send messages between the client and server.
 
 In the server config you can create a `messages` section, like this:
 
+    // On the server
     cloak.configure({
       ...
       messages: {
@@ -79,10 +80,11 @@ This event handler is called when `cloak.message('myMessage')` is called on the 
 
 Similarly, you can add a `message`s section to the client configuration:
 
+    // On the client
     cloak.configure({
       ..
       messages: {
-        'differentMessage': function(arg) {
+        differentMessage: function(arg) {
           console.log('server said: ' + arg);
         }
       }
