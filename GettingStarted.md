@@ -1,4 +1,4 @@
-## What does it do?
+## What does Cloak do?
 
 Cloak is a library for writing networked HTML5 games using Node.js. By "networked" I mean they are either *server-validated* single-player games, or they are multiplayer games. Cloak provides a variety of systems that are useful for networked games, such as:
 
