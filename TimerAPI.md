@@ -1,5 +1,7 @@
 Timers are created on the server with `cloak.createTimer`. See [[ServerAPI]].
 
+Timers attempt to compensate for network latency when synchronizing with the client.
+
 ## Properties
 
 The 3 parameters when creating a timer are:
