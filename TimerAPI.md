@@ -1,10 +1,32 @@
 Timers are created on the server with `cloak.createTimer`. See [[ServerAPI]].
 
+## Properties
+
 The 3 parameters when creating a timer are:
 
 * `name` the name of the timer. It is used for `timer.sync`.
 * `millis` the starting value of the timer.
 * `descending` if the timer values decrease over time, rather than increase (a countdown vs a stopwatch)
+
+## Example
+
+  // On the server
+  var timer = cloak.createTimer('myTimer');
+  timer.start();
+  // later
+  timer.sync(user);
+
+  // Client configuration
+  client.configure({
+    ...
+    timerEvents: {
+      myTimer: function(millis) {
+        console.log('myTimer value: ' + millis);
+      }
+    }
+  });
+
+## Methods
 
 ### timer.sync(user)
 
