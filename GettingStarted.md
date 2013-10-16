@@ -93,4 +93,4 @@ Similarly, you can add a `messages` section to the client configuration:
 
 On the server you can't just call `cloak.message` to respond. You can call `cloak.messageAll('differentMessage', 'hello everyone!')`, or if you have a reference to a specific user object you can call `user.message('differentMessage', 'hello client!')`
 
-Hopefully that gets you on your feet. The next step is to learn more from the [documentation](https://github.com/bocoup/cloak/wiki). If you have any questions you just can't figure out, [open a bug](https://github.com/bocoup/cloak/issues?state=open) and label it as a question.
+Hopefully that gets you on your feet. The next step is to learn more from the [documentation](https://github.com/bocoup/cloak/wiki). If you have any questions you just can't figure out, [open a bug](https://github.com/bocoup/cloak/issues?state=open) and label it as a question. I hope Cloak helps you make awesome games!
