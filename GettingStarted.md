@@ -43,6 +43,8 @@ That is all you need to do to write a simple Cloak server. It just doesn't do mu
 
 To run the server, type `node server.js` in this directory.
 
+## Creating the client
+
 In another directory start making a client. There are plenty of different ways to do this. Bare minimum, create an `index.html` that includes the cloak client JavaScript. In your own JavaScript, you can connect to the Cloak server like this:
 
     cloak.configure({
@@ -51,3 +53,10 @@ In another directory start making a client. There are plenty of different ways t
 
     cloak.run('http://localhost:8090');
 
+If you run this while the Cloak server is running, it'll connect!
+
+## Sending messages
+
+The main thing you'll want to do is send messages between the client and server.
+
+(todo)
