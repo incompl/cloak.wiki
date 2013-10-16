@@ -4,6 +4,7 @@
   * [[API|ServerAPI]]
     * [[User|UserAPI]]
     * [[Room|RoomAPI]]
+    * [[Timer|TimerAPI]]
 * _Client_
   * [[Configuration|ClientConfiguration]]
   * [[API|ClientAPI]]
