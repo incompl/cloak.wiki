@@ -63,4 +63,32 @@ If you run this while the Cloak server is running, it'll connect!
 
 The main thing you'll want to do is send messages between the client and server.
 
-(todo)
+In the server config you can create a `messages` section, like this:
+
+    cloak.configure({
+      ...
+      messages: {
+        myMessage: function(arg, user) {
+          console.log('message from client received!');
+        }
+      }
+      ...
+    });
+
+This event handler is called when `cloak.message('myMessage')` is called on the client.
+
+Similarly, you can add a `message`s section to the client configuration:
+
+    cloak.configure({
+      ..
+      messages: {
+        'differentMessage': function(arg) {
+          console.log('server said: ' + arg);
+        }
+      }
+      ..
+    });
+
+On the server you can't just call `cloak.message` to respond. You can call `cloak.messageAll('differentMessage', 'hello everyone!')`, or if you have a reference to a specific user object you can call `user.message('differentMessage', 'hello client!')`
+
+Hopefully that gets you on your feet, the next step is to learn more from the [documentation](https://github.com/bocoup/cloak/wiki). If you have any questions you just can't figure out, [open a bug](https://github.com/bocoup/cloak/issues?state=open) and label it as a question.
