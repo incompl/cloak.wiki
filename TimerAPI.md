@@ -20,8 +20,9 @@ The 3 parameters when creating a timer are:
     client.configure({
       ...
       timerEvents: {
-      myTimer: function(millis) {
-        console.log('myTimer value: ' + millis);
+        myTimer: function(millis) {
+          console.log('myTimer value: ' + millis);
+        }
       }
     });
 
