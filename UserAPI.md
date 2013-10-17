@@ -13,3 +13,7 @@ Enter a [[room|RoomAPI]]
 ### user.leaveRoom()
 
 User leaves the room they're currently in, if they are in one. They return to the lobby if the server is configured to `autoJoinLobby` (default is true)
+
+### user.getRoom()
+
+Get the [[Room|RoomAPI]] that this user is in.
