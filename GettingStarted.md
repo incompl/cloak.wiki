@@ -15,9 +15,9 @@ Your game will have a client and a server. The client is a HTML5 and JavaScript 
 
 If you are familiar with [Socket.io](http://socket.io/) this may look familiar. You can think of Cloak as a game-specific version of Socket.io with extra sugar. It currently uses Socket.io as a dependency, but in the future we might support other network libraries.
 
-## Example game
+## Example app
 
-If you would rather learn by taking an existing game and looking under the hood, check out [the example game](https://github.com/bocoup/cloak/tree/master/example)
+If you would rather learn by taking an existing app and looking under the hood, check out [the chat example](https://github.com/bocoup/cloak/tree/master/example-chat)
 
 ## Creating the server
 
