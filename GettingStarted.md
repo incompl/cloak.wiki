@@ -49,7 +49,7 @@ To run the server, type `node server.js` in this directory.
 
 ## Creating the client
 
-In another directory start making a client. There are plenty of different ways to do this. Bare minimum, create an `index.html` that includes the cloak client JavaScript. See the [example](https://github.com/bocoup/cloak/tree/master/example) if you need help with this. In your own JavaScript, you can connect to the Cloak server like this:
+In another directory start making a client. There are plenty of different ways to do this. Bare minimum, create an `index.html` that includes the cloak client JavaScript, as well as [[Underscore|http://underscorejs.org/]] and [[Socket.io|http://socket.io/]] See the [example](https://github.com/bocoup/cloak/tree/master/example) if you need help with this. In your own JavaScript, you can connect to the Cloak server like this:
 
     cloak.configure({
       // You'll add stuff here later.
