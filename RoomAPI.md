@@ -6,6 +6,10 @@ Add a user to this room. If they are already in a room, they are removed from it
 
 Remove a user from this room. They are added to the lobby if the server is configured to `autoJoinLobby` (default true). If the user is not in this room, nothing happens and no error occurs.
 
+### room.getMembers()
+
+Returns an array of IDs of users that are members of this room.
+
 ### room.data
 
 An object for you to store custom data for each room. Initially it is `{}` and no data is added automatically by cloak.
