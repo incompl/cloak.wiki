@@ -10,7 +10,7 @@ These are passed to `cloak.configure()` before calling `cloak.run()` See [[Serve
 * `reconnectWait` how long the server waits (in milliseconds) for a user to reconnect before deleting them and removing them from any rooms they're in. default 10000. set to `null` to wait forever
 * `reconnectWaitRoomless` override `reconnectWait` for users that are not in a room. default `null` which means same as `reconnectWait` Note: this wait time refers to _how long they have been disconnected total_, not how long since they left a room.
 * `roomLife` how long in ms a room is open before it automatically closes. set to null for infinite. default null
-* `notifyRoomChanges` send `roomCreated` and `roomDeleted` messages to lobby members. default true
+* `notifyRoomChanges` send `roomCreated` and `roomDeleted` server events to lobby members. default true
 * `messages`
   * custom events to handle messages from client. The parameters are the message argument from the client and the [[User|UserAPI]] object.
 * `room`
