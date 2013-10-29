@@ -14,6 +14,14 @@ Returns an array of IDs of users that are members of this room.
 
 An object for you to store custom data for each room. Initially it is `{}` and no data is added automatically by cloak.
 
+### room.isLobby
+
+True if the room is the lobby.
+
+### room.name
+
+The name set when the room was created.
+
 ### room.age()
 
 Age of this room in milliseconds
