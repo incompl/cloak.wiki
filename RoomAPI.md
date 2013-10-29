@@ -18,6 +18,10 @@ An object for you to store custom data for each room. Initially it is `{}` and n
 
 True if the room is the lobby.
 
+### room.id
+
+A unique id for this room.
+
 ### room.name
 
 The name set when the room was created.
