@@ -6,7 +6,7 @@
   * `resume` (after reconnection only)
   * `disconnect` (any disconnection)
   * `end` (cloak shut down, either due to unrecoverable error or `cloak.end()`)
-  * `error` (cloak error message such as connection timeout)
+  * `error` (cloak error such as connection timeout. argument will have error information)
   * `joinedRoom` (you join a room)
   * `leftRoom` (you leave a room)
   * `roomMemberJoined` (someone joined the room you're in)
