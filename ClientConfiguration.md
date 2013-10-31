@@ -1,12 +1,12 @@
 * `messages`
   * custom events to handle messages from server
 * `serverEvents`
-  * `connect` (socket.io connect)
-  * `disconnect` (socket.io disconnect)
-  * `begin` (cloak begin, after connect)
-  * `resume` (cloak resume, after connect)
-  * `end` (cloak end, after disconnect)
-  * `error` (cloak error message)
+  * `connecting` (trying to connect, will be followed by `begin`, `resume`, or `error`)
+  * `begin` (the first time you connect only)
+  * `resume` (after reconnection only)
+  * `disconnect` (any disconnection)
+  * `end` (cloak shut down, either due to unrecoverable error or `cloak.end()`)
+  * `error` (cloak error message such as connection timeout)
   * `joinedRoom` (you join a room)
   * `leftRoom` (you leave a room)
   * `roomMemberJoined` (someone joined the room you're in)
