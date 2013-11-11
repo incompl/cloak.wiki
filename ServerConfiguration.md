@@ -1,6 +1,7 @@
 These are passed to `cloak.configure()` before calling `cloak.run()` See [[ServerAPI]] for more details on running the server.
 
 * `port` to run on
+* `express` Express server to run on. Use instead of `port`. [example](https://github.com/incompl/cloak/blob/master/test/express.js)
 * `gameLoopSpeed` how frequently do game loop "pulses" happen in ms. default 100
 * `defaultRoomSize` Maximum number of players in a room. Default null (no maximum) but can be any number 1 or greater. Set to 1 for a single player game.
 * `autoJoinLobby` default true. Players automatically join the lobby after connecting, when leaving a room, etc.
