@@ -17,7 +17,7 @@ If you are familiar with [Socket.io](http://socket.io/) this may look familiar. 
 
 ## Example app
 
-If you would rather learn by taking an existing app and looking under the hood, check out [the chat example](https://github.com/bocoup/cloak/tree/master/example/chat)
+If you would rather learn by taking an existing app and looking under the hood, check out [the chat example](https://github.com/incompl/cloak/tree/master/examples/chat)
 
 ## Creating the server
 
@@ -49,7 +49,7 @@ To run the server, type `node server.js` in this directory.
 
 ## Creating the client
 
-In another directory start making a client. There are plenty of different ways to do this. Bare minimum, create an `index.html` that includes the cloak client JavaScript, as well as [[Underscore|http://underscorejs.org/]] and [[Socket.io|http://socket.io/]] See the [example](https://github.com/bocoup/cloak/tree/master/example) if you need help with this. In your own JavaScript, you can connect to the Cloak server like this:
+In another directory start making a client. There are plenty of different ways to do this. Bare minimum, create an `index.html` that includes the cloak client JavaScript, as well as [[Underscore|http://underscorejs.org/]] and [[Socket.io|http://socket.io/]] See the [example](https://github.com/incompl/cloak/tree/master/examples/chat) if you need help with this. In your own JavaScript, you can connect to the Cloak server like this:
 
     cloak.configure({
       // You'll add stuff here later.
@@ -95,4 +95,4 @@ On the server you can't just call `cloak.message` to respond. You can call `cloa
 
 ## Learning more
 
-Hopefully that gets you on your feet. The next step is to learn more from the [documentation](https://github.com/bocoup/cloak/wiki). If you have any questions you just can't figure out, [open a bug](https://github.com/bocoup/cloak/issues?state=open) and label it as a question. I hope Cloak helps you make awesome games!
+Hopefully that gets you on your feet. The next step is to learn more from the [documentation](https://github.com/incompl/cloak/wiki). If you have any questions you just can't figure out, [open a bug](https://github.com/incompl/cloak/issues?state=open) and label it as a question. I hope Cloak helps you make awesome games!
