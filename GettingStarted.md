@@ -17,7 +17,7 @@ If you are familiar with [Socket.io](http://socket.io/) this may look familiar. 
 
 ## Example app
 
-If you would rather learn by taking an existing app and looking under the hood, check out [the chat example](https://github.com/bocoup/cloak/tree/master/example-chat)
+If you would rather learn by taking an existing app and looking under the hood, check out [the chat example](https://github.com/bocoup/cloak/tree/master/example/chat)
 
 ## Creating the server
 
@@ -28,7 +28,7 @@ To start making a game using Cloak, make sure you have the following software al
 First, create a directory for your server and add `package.json` and `server.js` files. A good starting `package.json` looks like this:
 
     {
-      name: 'My Cool Game'
+      "name": "My Cool Game"
     }
 
 Before writing your server code, install the Cloak NPM module. Type `npm install cloak --save`. The `--save` flag will add it to your `package.json` as a dependency. Later on you can use `npm install` to install all dependencies listed in the `package.json`.
