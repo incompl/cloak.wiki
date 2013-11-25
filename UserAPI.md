@@ -2,6 +2,10 @@
 
 Send a message to this user. The message handler on the [[client|ClientAPI]] is called if there is one for this message name.
 
+### user.name
+
+Defaults to `"Nameless User"`
+
 ### user.connected()
 
 Returns `true` if the user is currently connected, otherwise `false`
