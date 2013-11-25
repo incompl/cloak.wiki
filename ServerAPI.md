@@ -45,6 +45,10 @@ Create a room. Size is the maximum number of allowed members. If size is omitted
 
 Get a room by its ID.
 
+### cloak.getLobby()
+
+Get the one and only lobby room.
+
 ### cloak.deleteRoom(room)
 
 Delete a room. All members are kicked out. If the server is configured to `autoJoinLobby` (as by default) the users are added to the lobby.
