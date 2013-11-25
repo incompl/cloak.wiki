@@ -23,3 +23,4 @@ These are passed to `cloak.configure()` before calling `cloak.run()` See [[Serve
   * `shouldAllowUser` function that takes a user and returns true if the user is allowed to join at this time. default is to always allow users to join rooms
 * `lobby`
   * has the same events as `room` (see above) but they only apply to the lobby
+* `uncaughtException` A function to call on any uncaught exception in the process. This can be useful for development but is [not recommended in production](http://nodejs.org/api/domain.html#domain_warning_don_t_ignore_errors).
