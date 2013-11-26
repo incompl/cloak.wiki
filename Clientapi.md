@@ -31,6 +31,6 @@ Sends a message to the [[server|ServerAPI]]. The message handler on the server g
 
 Returns true or false
 
-### cloak.end()
+### cloak.stop()
 
 Disconnect and do not attempt to reconnect.
