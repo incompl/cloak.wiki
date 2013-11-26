@@ -27,3 +27,7 @@ User leaves the room they're currently in, if they are in one. They return to th
 ### user.getRoom()
 
 Get the [[Room|RoomAPI]] that this user is in.
+
+### user.delete()
+
+User is kicked from any rooms they're in and is disconnected.
