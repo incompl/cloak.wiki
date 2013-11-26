@@ -6,9 +6,9 @@ Add a user to this room. If they are already in a room, they are removed from it
 
 Remove a user from this room. They are added to the lobby if the server is configured to `autoJoinLobby` (default true). If the user is not in this room, nothing happens and no error occurs.
 
-### room.getMembers()
+### room.getMembers(json)
 
-Returns an array of IDs of users that are members of this room.
+Returns an array of all users. If optional json argument is true, return array of {id: str, name: str} objects.
 
 ### room.data
 
