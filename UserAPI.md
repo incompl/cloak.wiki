@@ -16,7 +16,7 @@ Defaults to `"Nameless User"`
 
 Returns `true` if the user is currently connected, otherwise `false`
 
-### user.enterRoom(room)
+### user.joinRoom(room)
 
 Enter a [[room|RoomAPI]]
 
