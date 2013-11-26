@@ -5,4 +5,4 @@
 
 ## Every time
 
-* Run `grunt test`
+* Run `grunt test` in project root
