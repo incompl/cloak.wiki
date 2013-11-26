@@ -1,4 +1,4 @@
-Users are created automatically by Cloak and can be retrieved with `cloak.getUsers()` or `room.getMembers()`
+Users are created automatically by Cloak on new connections and can be retrieved with `cloak.getUsers()` or `room.getMembers()`
 
 ### user.message(name, arg)
 
