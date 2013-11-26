@@ -45,15 +45,19 @@ The same as doing `user.message(name, arg)` for every connected user.
 
 Create a room. Size is the maximum number of allowed members. If size is omitted, uses the server's `defaultRoomSize` setting.
 
-### cloak.listRooms()
-
-Return an array of simplified room objects that is safe to send to the client.
-
-    [{id: ..., name: ..., userCount: ..., users: [{id: ..., username: ...}...], size: ...} ...]
-
 ### cloak.getRoom(id)
 
 Get a room by its ID.
+
+### cloak.getRooms(json)
+
+Return an array of [[rooms|RoomAPI]]. If the optional `json` argument is true, instead return an array of objects that look like this:
+
+    {id: ..., 
+     name: ...,
+     userCount: ...,
+     users: [{id: ..., username: ...}...],
+     size: ...}
 
 ### cloak.getLobby()
 
