@@ -59,14 +59,6 @@ Get a room by its ID.
 
 Get the one and only lobby room.
 
-### cloak.deleteRoom(room)
-
-Delete a room. All members are kicked out. If the server is configured to `autoJoinLobby` (as by default) the users are added to the lobby.
-
-### cloak.deleteUser(user)
-
-Delete a user. They are immediately disconnected.
-
 ### cloak.createTimer(name, millis, descending)
 
 Creates and returns a [[Timer|TimerAPI]] object. `name` is required. `millis` defaults to `0`, `descending` defaults to `false`.
