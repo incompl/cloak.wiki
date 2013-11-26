@@ -29,9 +29,13 @@ Example:
 
 Returns the number of users on the server. Includes users that are disconnected but have not been pruned per the `reconnectWait` setting.
 
-### cloak.getUsers()
+### cloak.getUser(id)
 
-Returns an array of all users.
+Get a user by id.
+
+### cloak.getUsers(json)
+
+Returns an array of all [[users|UserAPI]]. If optional `json` argument is true, return array of `{id: str, name: str}` objects.
 
 ### cloak.messageAll(name, arg)
 
