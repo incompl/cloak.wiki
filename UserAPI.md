@@ -1,3 +1,5 @@
+Users are created automatically by Cloak and can be retrieved with `cloak.getUsers()` or `room.getMembers()`
+
 ### user.message(name, arg)
 
 Send a message to this user. The message handler on the [[client|ClientAPI]] is called if there is one for this message name.
