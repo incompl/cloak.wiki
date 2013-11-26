@@ -4,6 +4,10 @@ Users are created automatically by Cloak on new connections and can be retrieved
 
 Send a message to this user. The message handler on the [[client|ClientAPI]] is called if there is one for this message name.
 
+### user.id
+
+A unique ID for this user
+
 ### user.name
 
 Defaults to `"Nameless User"`
