@@ -53,11 +53,13 @@ Get a room by its ID.
 
 Return an array of [[rooms|RoomAPI]]. If the optional `json` argument is true, instead return an array of objects that look like this:
 
-    {id: ..., 
-     name: ...,
-     userCount: ...,
-     users: [{id: ..., username: ...}...],
-     size: ...}
+    {
+      id: ..., 
+      name: ...,
+      userCount: ...,
+      users: [{id: ..., username: ...}...],
+      size: ...
+    }
 
 ### cloak.getLobby()
 
