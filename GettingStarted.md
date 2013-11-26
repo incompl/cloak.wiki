@@ -28,7 +28,7 @@ To start making a game using Cloak, make sure you have the following software al
 First, create a directory for your server and add `package.json` and `server.js` files. A good starting `package.json` looks like this:
 
     {
-      "name": "My Cool Game"
+      "name": "MyCoolGame"
     }
 
 Before writing your server code, install the Cloak NPM module. Type `npm install cloak --save`. The `--save` flag will add it to your `package.json` as a dependency. Later on you can use `npm install` to install all dependencies listed in the `package.json`.
