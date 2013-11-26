@@ -33,3 +33,7 @@ Age of this room in milliseconds
 ### room.messageMembers(name, arg)
 
 The same as doing `user.message(name, arg)` for each user in the room.
+
+### room.delete()
+
+Deletes the room. All members are kicked out. If the server is configured to `autoJoinLobby` (as by default) the users are added to the lobby. Otherwise they become roomless.
