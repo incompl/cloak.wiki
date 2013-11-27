@@ -61,6 +61,10 @@ Return an array of [[rooms|RoomAPI]]. If the optional `json` argument is true, i
       size: ...
     }
 
+### cloak.roomCount()
+
+Get the total number of non-lobby rooms.
+
 ### cloak.getLobby()
 
 Get the one and only lobby room.
