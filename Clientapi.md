@@ -31,6 +31,10 @@ Sends a message to the [[server|ServerAPI]]. The message handler on the server g
 
 Returns true or false
 
+### cloak.currentUser()
+
+Get the unique id of the current user. This is the same value as `user.id` on the server.
+
 ### cloak.stop()
 
 Disconnect and do not attempt to reconnect.
