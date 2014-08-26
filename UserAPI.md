@@ -12,6 +12,10 @@ A unique ID for this user
 
 Defaults to `"Nameless User"`
 
+### user.data
+
+An object for you to store custom data for each user. Initially it is {} and no data is added automatically by cloak.
+
 ### user.connected()
 
 Returns `true` if the user is currently connected, otherwise `false`
