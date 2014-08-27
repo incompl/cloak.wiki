@@ -18,4 +18,4 @@
 * `timerEvents`
   * See [[TimerAPI]]
 * `initialData`
-  * Sent to server to initialize `user.data`. [See user.data](https://github.com/incompl/cloak/wiki/UserAPI)
+  * Sent to server to initialize `user.data`. See [user.data](https://github.com/incompl/cloak/wiki/UserAPI)
