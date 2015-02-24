@@ -21,9 +21,9 @@ These are passed to `cloak.configure()` before calling `cloak.run()` See [[Serve
   * `memberLeaves` called when a member leaves the room. `this` is the room, function arg is the user
   * `close` callback on closing of room
   * `shouldAllowUser` function that takes a user and returns true if the user is allowed to join at this time. default is to always allow users to join rooms
+* `lobby`
+  * has the same events as `room` (see above) but they only apply to the lobby
 * `clientEvents`
   * `begin` a client has connected for the first time. Argument is the user object.
   * `disconnect` a client has disconnected. Argument is the user object.
   * `resume` a client has reconnected. Argument is the user object.
-* `lobby`
-  * has the same events as `room` (see above) but they only apply to the lobby
