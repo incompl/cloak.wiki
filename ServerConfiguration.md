@@ -27,3 +27,5 @@ These are passed to `cloak.configure()` before calling `cloak.run()` See [[Serve
   * `begin` a client has connected for the first time. Argument is the user object.
   * `disconnect` a client has disconnected. Argument is the user object.
   * `resume` a client has reconnected. Argument is the user object.
+* `socketIo`
+  * You can pass through socket.IO server configuration options here.
