@@ -19,5 +19,5 @@
   * See [[TimerAPI]]
 * `initialData`
   * Sent to server to initialize `user.data`. See [user.data](https://github.com/incompl/cloak/wiki/UserAPI)
-* `socket.io`
+* `socketIo`
   * You can pass Socket.IO client options here.
